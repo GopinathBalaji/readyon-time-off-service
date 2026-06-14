@@ -1,6 +1,6 @@
 # ReadyOn Time-Off Microservice
 
-NestJS + SQLite implementation of the ReadyOn take-home assignment. The service manages time-off requests, local balance reservations, HCM realtime sync, HCM batch sync, and mock HCM endpoints for tests.
+NestJS + SQLite implementation for time-off requests, local balance reservations, HCM realtime sync, HCM batch sync, and mock HCM endpoints for tests.
 
 ## Requirements
 
