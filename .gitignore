@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+data/
+
+.env
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+*.tsbuildinfo
+npm-debug.log*
